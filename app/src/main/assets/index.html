@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Programme ski</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1 id="title">Programme ski</h1>
+    <div id="subtitle"></div>
+  </header>
+
+  <main id="view"></main>
+
+  <button id="fab" aria-label="Minuteur">⏱</button>
+
+  <section id="timer" class="sheet" hidden>
+    <div class="row between">
+      <div class="tlabel" id="t-label"></div>
+      <button class="btn small" data-t="close">Fermer</button>
+    </div>
+    <div class="tbig" id="t-big">00:00</div>
+    <div class="row center">
+      <button class="btn primary" data-t="toggle" id="t-toggle">Démarrer</button>
+      <button class="btn" data-t="reset">Remettre</button>
+      <button class="btn" data-t="plus" id="t-plus">+15 s</button>
+    </div>
+    <div class="row center presets">
+      <button class="btn small" data-p="30">30 s</button>
+      <button class="btn small" data-p="45">45 s</button>
+      <button class="btn small" data-p="60">60 s</button>
+      <button class="btn small" data-p="90">90 s</button>
+      <button class="btn small" data-p="120">2 min</button>
+      <button class="btn small" data-p="0">Chrono</button>
+    </div>
+    <button class="btn primary big" data-t="use" id="t-use" hidden>Reporter</button>
+  </section>
+
+  <nav class="tabs">
+    <button data-tab="today">Aujourd'hui</button>
+    <button data-tab="tests">Tests</button>
+    <button data-tab="history">Historique</button>
+    <button data-tab="program">Programme</button>
+    <button data-tab="settings">Réglages</button>
+  </nav>
+
+  <script src="figures.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
